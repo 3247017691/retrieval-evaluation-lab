@@ -1,0 +1,22 @@
+[project]
+name = "retrieval-evaluation-lab"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "fonttools>=4.67.0",
+    "jieba>=0.42.1",
+    "langchain>=0.3,<0.4",
+    "langchain-community>=0.3,<0.4",
+    "langchain-core>=0.3,<0.4",
+    "langchain-openai>=0.3,<0.4",
+    "nest-asyncio>=1.6.0",
+    "pypdf>=6.21.1",
+    "python-dotenv>=1.2.4",
+    "ragas==0.3.3",
+    "rank-bm25>=0.2.2",
+    "rapidfuzz>=3.14.6",
+]
+
+[[tool.uv.index]]
+url = "https://pypi.tuna.tsinghua.edu.cn/simple"
+default = true
